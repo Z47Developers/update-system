@@ -1,4 +1,4 @@
-const version = "1.1.1"
+const version = "1.2"
 
 async function getLastVersion() {
     const response = await fetch("https://raw.githubusercontent.com/Z47Developers/update-system/refs/heads/main/version.json")
